@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring hotel</title>
+    <!-- <link rel="stylesheet" href="stylesheet/main1.css"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="/stylesheet/main1.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+  </head>
+
+<body class="bg-dark-blue ">
+   <!-- Navbar -->
+   <main>
+   <nav class="navbar navbar-expand-lg py-4">
+    <div class="container">
+          <div class="logo-details">
+            <i class="fab fa-slack text-white fs-3"></i>
+            <span class="logo_name text-white fs-3">SPRING HOTEL</span>
+          </div>
+      <button class="navbar-toggler border-0 shadoe-none text-black" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse text-center" id="navbarSupportedContent">
+        <ul class="navbar-nav m-auto mb-2 mb-lg-0 gap-4">
+          <li class="nav-item">
+            <a class="nav-link text-white" aria-current="page" href="index.html">Home</a>
+          </li>
+           <li class="nav-item">
+            <a class="nav-link text-white" aria-current="page" href="room.html">Rooms</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" aria-current="page" href="about.html">About</a>
+          </li>
+         
+          <li class="nav-item">
+            <a class="nav-link text-white" aria-current="page" href="blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" aria-current="page" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" aria-current="page" href=""><span class="text-green text-uppercase">Book a table</span></a>
+          </li>
+        </ul>
+        <a class="btn mybtn rounded-0 text-uppercase bg-green" href="signup.html" role="button">SignUp</a>
+      </div>
+    </div>
+  </nav>
+
+  
+  
+
+
+    
+    <section class="hero-section d-flex align-items-center ">
+      <div class="container">
+      <div class="row align-items-center gap-4 gap-lg-0">
+        <div class="col-lg-6">
+          <span class="text-white main-txt">Welcome To</span>
+          <h1 class="text-black text-white">Spring hotel <span class="text-green"></span></h1>
+          <p class="text-gray my-4 text-white">Enjoy delicious food, a cozy ambiance, and excellent service. We offer a variety of cuisines, from [mention cuisine type] to signature specialties. Whether it's dine-in, takeaway, or delivery, we ensure a delightful experience.
+          </p>
+            <a class="btn mybtn rounded-0 text-uppercase bg-green" href="#" role="button">view more</a>
+        </div>
+
+
+        <div class="col-lg-6 ">
+          <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="2000">
+                <img src="images/table 1.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item" data-bs-interval="2000">
+                <img src="images/pexels-cottonbro-5371554.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/table3.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/table2.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+    </div>
+    </section>
+
+
+    <section class="section-container">
+      <div class="container">
+        <div class="row align-items-center gap-5 gap-lg-0">
+          <div class="col-lg-6 glow order-last order-lg-first">
+            <<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="images/table 1.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                  <img src="images/table2.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                  <img src="images/table3.jpg" class="d-block w-100" alt="...">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+          <span class="text-white main-txt">Welcome To Spring.</span>
+          <h2 class="text-green ab">About Us</h2>
+          <!-- <h5 class="text-white mt-4">Lorem ipsum, dolor sit amet consectetur.</h5> -->
+          
+          <p class="text-gray para">Built in 1910 during the Belle Epoque period, this hotel is located in the center of Paris, with easy access to the city’s tourist attractions. It offers tastefully decorated rooms.</p>
+          <h5 class="text-white">Contact Info</h5>
+          <p class="text-gray para">We’d love to hear from you! Whether you have a question, feedback, or a special request, our team is here to assist you.
+          <a class="text-green d-block " href="">www.@gmail.com</a>
+          </p>
+          <a class="btn mybtn rounded-0 text-uppercase bg-green" href="#" role="button">Let's talk</a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+<section class="section-container">
+  <div class="container text-center">
+    <span class="text-white text-uppercase main-txt">Spring hotel special menu</span>
+    <h2 class="text-green fw-semibold">Menu</h2>
+
+    <div class="row mt-5 gap-4 gap-lg-0">
+      <div class="col-lg-4">
+        <div class="card bg-dark-blue py-5 glow hover-card">
+          <div class="card-body">
+            <i class="fa-solid fa-seedling d-block fs-1 text-green mb-4"></i>
+            <!-- <span class="text-white text-uppercase main-txt">145 projects</span> -->
+            <h5 class="card-title text-white  fs-4 mb-3">Veg Food</h5>
+            <p class="card-title text-gray">Pure Veg Delights at Spring hotel!
+
+              Enjoy a delicious variety of pure vegetarian dishes, crafted with fresh ingredients and authentic flavors. From traditional favorites to modern specialties, we offer a wholesome and satisfying dining experience.</p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card bg-dark-blue py-5 glow hover-card">
+          <div class="card-body">
+            <i class="fa-solid fa-utensils d-block fs-1 text-green mb-4"></i>
+            <!-- <span class="text-white text-uppercase main-txt">161 projects</span> -->
+            <h5 class="card-title text-white  fs-4 mb-3">Non veg Food</h5>
+            <p class="card-title text-gray">Savor the Best Non-Veg Delicacies at Spring hotel!
+
+              Indulge in a rich variety of mouthwatering non-vegetarian dishes, expertly prepared with the finest ingredients and bold flavors. From succulent grills to aromatic curries, we bring you an unforgettable dining experience.</p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card bg-dark-blue py-5 glow hover-card">
+          <div class="card-body">
+            <i class="fa-solid fa-bowl-food d-block fs-1 text-green mb-4"></i>
+            <!-- <span class="text-white text-uppercase main-txt">101 projects</span> -->
+            <h5 class="card-title text-white  fs-4 mb-3">Chinese Food</h5>
+            <p class="card-title text-gray">Authentic Chinese Flavors at Spring hotel!
+
+              Experience the rich and savory taste of Chinese cuisine with our expertly prepared dishes. From sizzling stir-fries to delicious dumplings, we bring you the best flavors of China in every bite.</p>
+            
+          </div>
+        </div>
+      </div>
+      
+    
+    </div>
+
+  </div>
+</section>
+<section class="hero-section d-flex align-items-center ">
+      <div class="container">
+      <div class="row align-items-center gap-4 gap-lg-0">
+        <div class="col-lg-6">
+          <div class="logo-details">
+            <i class="fab fa-slack text-white fs-3"></i>
+            <span class="logo_name text-white fs-3">SPRING HOTEL</span>
+          </div>
+          <h1 class="text-black text-white fs-1">Book A <span class="text-green">Table</span>  Online <span class="text-green"></span></h1>
+          <form class="p-1  rounded shadow  text-black">
+            <div class="mb-1">
+                <label class="form-label bg-dark-blue text-white">Full Name</label>
+                <input type="text" class="form-control bg-dark-blue text-white" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-1">
+                <label class="form-label text-white">Email</label>
+                <input type="email" class="form-control bg-dark-blue text-white" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-1">
+                <label class="form-label text-white">Phone Number</label>
+                <input type="tel" class="form-control bg-dark-blue text-white" placeholder="Enter your phone number" required>
+            </div>
+            <div class="mb-1">
+                <label class="form-label text-white">Date</label>
+                <input type="date" class="form-control bg-dark-blue text-white" required>
+            </div>
+            
+            
+            
+            <button type="submit" class="btn btn-primary w-100 bg-dark-blue">Book Now</button>
+        </form>
+        </div>
+
+
+        <div class="col-lg-6 ">
+          <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="2000">
+                <img src="images/table 1.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item" data-bs-interval="2000">
+                <img src="images/table4.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/table5.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item"data-bs-interval="2000">
+                <img src="images/pexels-igor-starkov-233202-1307698.jpg" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+    </div>
+    </section>
+
+<section class="section-container">
+  <div class="container text-center">
+    <span class="text-white text-uppercase main-txt">Some service of Spring Hotel</span>
+    <h2 class="text-green fw-semibold">Service</h2>
+      <div class="row justify-content-center mt-5 mb-5 gap-5 ">
+        <div class="col-lg-4 mycard glow">
+          <div class="card bg-dark-blue text-center ">
+            <img src="images/restaurant-interior.jpg" alt="ViewScape">
+            <div class="card-body">
+              <h5 class="card-title text-white"> Snack Bar Service</h5>
+              <p class="card-text text-white">A snack bar service offers quick, delicious, and convenient food options, perfect for on-the-go customers. From crispy snacks to refreshing beverages, we serve freshly prepared treats with fast and friendly service. Enjoy a variety of bites, from sandwiches and fries to smoothies and coffee—perfect for a quick break or casual dining!</p>
+             
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 mycard glow">
+          <div class="card bg-dark-blue text-center">
+            <img src="images/pexels-brett-sayles-2856032.jpg" alt="ViewScape">
+            <div class="card-body">
+              <h5 class="card-title text-white">Self-Service </h5>
+              <p class="card-text text-white"> Customers can place their orders via touch-screen kiosks or tablets placed at tables. These devices display the menu, and guests can select their food, customize their orders, and proceed to checkout.</p>
+             
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 mycard glow">
+          <div class="card bg-dark-blue text-center">
+            <img src="images/pexels-igor-starkov-233202-1307698.jpg" alt="ViewScape">
+            <div class="card-body">
+              <h5 class="card-title text-white">Cafeteria Service </h5>
+              <p class="card-text text-white">Our cafeteria service provides a comfortable and inviting space for guests to enjoy freshly prepared meals. With a diverse menu featuring hot and cold dishes, beverages, and snacks, we cater to all tastes and preferences. Whether you're looking for a hearty meal or a light bite, our self-service setup ensures quick and efficient dining in a relaxed atmosphere. Perfect for casual dining, corporate lunches, or everyday meals!</p>
+             
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center mt-5 mb-5 gap-5 ">
+        <div class="col-lg-4 mycard glow">
+          <div class="card bg-dark-blue text-center ">
+            <img src="images/pexels-cottonbro-5371554.jpg" alt="ViewScape">
+            <div class="card-body">
+              <h5 class="card-title text-white">Room Service </h5>
+              <p class="card-text text-white">Our room service offers the ultimate convenience, delivering delicious meals and beverages straight to your doorstep. Whether you're craving a hearty breakfast, a light snack, or a gourmet dinner, our menu has something for every taste. Enjoy restaurant-quality food in the comfort of your room, with prompt and professional service available at your convenience. Perfect for a relaxing stay, late-night cravings, or private dining!</p>
+             
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 mycard glow">
+          <div class="card bg-dark-blue text-center">
+            <img src="images/pexels-fidel-2814828.jpg" alt="ViewScape">
+            <div class="card-body">
+              <h5 class="card-title text-white"> Buffet Service</h5>
+              <p class="card-text text-white">Our buffet service offers a delightful dining experience with a wide variety of freshly prepared dishes. Enjoy an extensive selection of appetizers, main courses, desserts, and beverages, catering to all tastes and preferences. With a self-serve setup, guests can savor unlimited portions of their favorite foods in a relaxed and inviting atmosphere. Perfect for family gatherings, corporate events, and special celebrations!</p>
+             
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 mycard glow">
+          <div class="card bg-dark-blue text-center">
+            <img src="images/pexels-tim-douglas-6205516.jpg" alt="ViewScape">
+            <div class="card-body">
+              <h5 class="card-title text-white">Single Point Service </h5>
+              <p class="card-text text-white">Our single point service ensures a quick and efficient dining experience, where customers place their orders at a single counter and receive their meals instantly. This streamlined approach minimizes wait times while maintaining high-quality food and service. Perfect for fast-paced environments, takeaways, and casual dining, our single point service offers convenience, speed, and delicious meals all in one place!</p>
+             
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</section>
+<!-- <section class="section-container"> -->
+  <footer>
+    <div class="content glow">
+      <div class="top">
+        <div class="logo-details">
+          <i class="fab fa-slack"></i>
+          <span class="logo_name">SPRING HOTEL</span>
+        </div>
+        <div class="media-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="link-boxes">
+        <ul class="box">
+          <li class="link_name">Company</li>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Get started</a></li>
+        </ul>
+        <ul class="box">
+          <li class="link_name">Services</li>
+          <li><a href="#">Room Service</a></li>
+          <li><a href="#">Buffet Service</a></li>
+          <li><a href="#">Cafeteria Service</a></li>
+          <li><a href="#">Single Point Service</a></li>
+        </ul>
+        <ul class="box">
+          <li class="link_name">Account</li>
+          <li><a href="#">Profile</a></li>
+          <li><a href="#">My account</a></li>
+          <li><a href="#">Prefrences</a></li>
+          <li><a href="#">Purchase</a></li>
+        </ul>
+        <ul class="box">
+          <li class="link_name">Branches</li>
+          <li><a href="#">Sagar</a></li>
+          <li><a href="#">Indore</a></li>
+          <li><a href="#">Bhopal</a></li>
+          <li><a href="#">Delhi</a></li>
+        </ul>
+        <ul class="box input-box">
+          <li class="link_name">Subscribe</li>
+          <li><input type="text" placeholder="Enter your email"></li>
+          <li><input type="button" value="Subscribe"></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom-details">
+      <div class="bottom_text">
+        <span class="copyright_text">Copyright © 2025 <a href="#">Shivakosti.</a>All rights reserved</span>
+        <span class="policy_terms">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms & condition</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+      
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="main.js"></script>
+</body>
+</html>
+
+
+
+
+  
